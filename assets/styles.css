@@ -128,7 +128,12 @@ main.order { max-width: 1012px; }
   padding: 0;
 }
 .products li { margin-bottom: 19px; }
-.products li a { overflow-wrap: anywhere; }
+/* "(Sponsored) <link>" stays on one line; on narrow phones the font shrinks
+   to fit the column (the line is ~23em wide) instead of wrapping. */
+.products .buy {
+  white-space: nowrap;
+  font-size: min(1em, calc((100vw - 32px) / 23.5));
+}
 
 @media (max-width: 760px) {
   h1 { font-size: 36px; }
