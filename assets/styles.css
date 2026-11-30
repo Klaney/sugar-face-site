@@ -116,7 +116,7 @@ main.order { max-width: 1012px; }
 }
 
 /* Recommended Products */
-.products { font-size: 14px; }
+.products { font-size: 16px; }
 .products h1 { text-align: center; }
 .products .disclosure {
   text-align: center;
